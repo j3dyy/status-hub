@@ -7,7 +7,7 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-11-28T22:57:37Z",
+    "lastUpdated": "2026-11-29T03:38:31Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
@@ -69,7 +69,7 @@
       "name": "GitHub",
       "url": "https://www.githubstatus.com",
       "icon": "github",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "gitlab",
@@ -83,7 +83,7 @@
       "name": "Bitbucket",
       "url": "https://bitbucket.status.atlassian.com",
       "icon": "bitbucket",
-      "status": "operational"
+      "status": "maintenance"
     },
     {
       "id": "vercel",
@@ -484,7 +484,7 @@
           "providerId": "github",
           "name": "GitHub Core Services",
           "description": "Git repository operations, Pull Requests, Webhooks and REST/GraphQL APIs",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.99,
           "currentLatencyMs": 85,
           "components": [
@@ -515,14 +515,14 @@
           "providerId": "github",
           "name": "GitHub Compute & Automation",
           "description": "GitHub Actions runners, Codespaces, and GitHub Copilot completions",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.92,
           "currentLatencyMs": 112,
           "components": [
             {
               "id": "gh-actions",
               "name": "GitHub Actions Workflow Runners",
-              "status": "operational"
+              "status": "degraded_performance"
             },
             {
               "id": "gh-copilot",
@@ -613,7 +613,7 @@
           "providerId": "bitbucket",
           "name": "Atlassian Bitbucket Cloud",
           "description": "Git repository hosting, Bitbucket Pipelines CI/CD, Pull Requests and REST API",
-          "status": "operational",
+          "status": "maintenance",
           "uptime90d": 99.94,
           "currentLatencyMs": 98,
           "components": [
@@ -640,7 +640,7 @@
             {
               "id": "bb-pipelines",
               "name": "Bitbucket Pipelines (CI/CD)",
-              "status": "operational"
+              "status": "under_maintenance"
             },
             {
               "id": "bb-webhooks",
@@ -1026,6 +1026,26 @@
   "incidents": {
     "active": [
       {
+        "id": "github-0fj57jwq889s",
+        "title": "Incident with Actions",
+        "providerId": "github",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2026-11-29T03:22:08.213Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-11-29T03:24:36.827Z",
+            "message": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-11-29T03:22:08.325Z",
+            "message": "We are investigating reports of degraded performance for Actions"
+          }
+        ]
+      },
+      {
         "id": "claude-3vbyqgnswwxq",
         "title": "Claude for Microsoft 365 add-in missing for some users",
         "providerId": "claude",
@@ -1052,26 +1072,6 @@
             "stage": "investigating",
             "timestamp": "2026-11-24T00:10:40.111Z",
             "message": "We are investigating an issue causing the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account. Work and school accounts do not appear affected, and Claude's other apps are unaffected. We will provide an update as soon as possible."
-          }
-        ]
-      },
-      {
-        "id": "cloudflare-l6xx47tc04v3",
-        "title": "Elevated error rates on subset of R2 requests",
-        "providerId": "cloudflare",
-        "severity": "minor",
-        "status": "monitoring",
-        "createdAt": "2026-11-28T22:23:57.940Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-11-28T22:37:40.833Z",
-            "message": "A fix has been implemented and we are monitoring the results."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-11-28T22:23:57.940Z",
-            "message": "Cloudflare is investigating elevated error rates affecting a subset of R2 requests for buckets located in Eastern Europe"
           }
         ]
       },

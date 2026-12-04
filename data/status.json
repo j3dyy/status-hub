@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-04T09:36:58Z",
+    "lastUpdated": "2026-12-04T18:22:03Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 2,
+      "activeIncidentsCount": 4,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -48,7 +48,7 @@
       "name": "Perplexity AI",
       "url": "https://status.perplexity.com",
       "icon": "perplexity",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "huggingface",
@@ -399,7 +399,7 @@
           "providerId": "perplexity",
           "name": "Perplexity Search & Sonar API",
           "description": "Perplexity.ai web search, Pro search, Sonar reasoning models and API endpoints",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.94,
           "currentLatencyMs": 132,
           "components": [
@@ -1025,6 +1025,41 @@
   ],
   "incidents": {
     "active": [
+      {
+        "id": "perplexity-01M910J9KVFNZVQ1SESSS2VFZF",
+        "title": "Slack integrations unavailable",
+        "providerId": "perplexity",
+        "severity": "none",
+        "status": "investigating",
+        "createdAt": "2026-12-04T17:10:25Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T18:12:28Z",
+            "message": "We are continuing to investigate the issue."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T17:10:25Z",
+            "message": "We\u2019re investigating an issue affecting our Slack integrations. The Slack connector and Computer in Slack are currently unavailable. Computer on the web and in the Perplexity apps is not affected."
+          }
+        ]
+      },
+      {
+        "id": "cloudflare-9g6zesv79jq6",
+        "title": "Elevated R2 latency for North America region",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2026-12-04T15:36:29.188Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T15:36:29.188Z",
+            "message": "Cloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the North America region (WNAM/ENAM). Users may experience increased response times when interacting with R2 storage in this location."
+          }
+        ]
+      },
       {
         "id": "cloudflare-0ocqieaifg7h",
         "title": "Changes to Cloudflare Workers are not producing Event Subscription events",

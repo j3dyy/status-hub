@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-04T18:22:03Z",
+    "lastUpdated": "2026-12-05T01:09:50Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 4,
+      "activeIncidentsCount": 6,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -27,7 +27,7 @@
       "name": "OpenAI",
       "url": "https://status.openai.com",
       "icon": "cpu",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "claude",
@@ -212,7 +212,7 @@
           "providerId": "openai",
           "name": "OpenAI API Platform",
           "description": "GPT-4o, o1 Reasoning, Embeddings, Audio & Structured Outputs",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.95,
           "currentLatencyMs": 154,
           "components": [
@@ -1026,13 +1026,88 @@
   "incidents": {
     "active": [
       {
+        "id": "openai-01M91KSA0G2CSC3N9HSRBXSWJC",
+        "title": "Elevated error rates in the Agents API",
+        "providerId": "openai",
+        "severity": "minor",
+        "status": "monitoring",
+        "createdAt": "2026-12-04T22:46:18Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-05T00:29:23Z",
+            "message": "We\u2019ve applied a mitigation and error rates in the Agents API have decreased. We\u2019re monitoring to make sure the improvement holds."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T23:47:18Z",
+            "message": "We\u2019re continuing to investigate elevated error rates in the Agents API. We\u2019ll update as we know more."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T23:16:30Z",
+            "message": "We\u2019re continuing to investigate elevated error rates in the Agents API. We\u2019ll update as we know more."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T22:46:18Z",
+            "message": "We\u2019re investigating elevated error rates affecting requests to the Agents API."
+          }
+        ]
+      },
+      {
+        "id": "openai-01M917EE0Y1DMFPWYC5PNV4KP1",
+        "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+        "providerId": "openai",
+        "severity": "none",
+        "status": "monitoring",
+        "createdAt": "2026-12-04T19:10:39Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-04T19:40:22Z",
+            "message": "Codex Cloud is currently operating normally. We\u2019re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We\u2019re also working on changes to reduce the likelihood and impact of a recurrence."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T19:10:39Z",
+            "message": "We\u2019re investigating intermittent errors when starting or resuming Codex Cloud tasks."
+          }
+        ]
+      },
+      {
         "id": "perplexity-01M910J9KVFNZVQ1SESSS2VFZF",
         "title": "Slack integrations unavailable",
         "providerId": "perplexity",
         "severity": "none",
-        "status": "investigating",
+        "status": "identified",
         "createdAt": "2026-12-04T17:10:25Z",
         "updates": [
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-04T23:59:19Z",
+            "message": "As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers\u2019 Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T23:26:09Z",
+            "message": "We are continuing to investigate the issue."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T21:30:51Z",
+            "message": "We are continuing to investigate the issue."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T20:24:52Z",
+            "message": "We are continuing to investigate the issue."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-04T19:24:59Z",
+            "message": "We are continuing to investigate the issue."
+          },
           {
             "stage": "investigating",
             "timestamp": "2026-12-04T18:12:28Z",
@@ -1046,17 +1121,17 @@
         ]
       },
       {
-        "id": "cloudflare-9g6zesv79jq6",
-        "title": "Elevated R2 latency for North America region",
-        "providerId": "cloudflare",
-        "severity": "minor",
+        "id": "perplexity-01M915PACNW98P5015NZ4NTQHE",
+        "title": "Third-party Computer connectors unavailable",
+        "providerId": "perplexity",
+        "severity": "none",
         "status": "investigating",
-        "createdAt": "2026-12-04T15:36:29.188Z",
+        "createdAt": "2026-12-04T18:40:00Z",
         "updates": [
           {
             "stage": "investigating",
-            "timestamp": "2026-12-04T15:36:29.188Z",
-            "message": "Cloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the North America region (WNAM/ENAM). Users may experience increased response times when interacting with R2 storage in this location."
+            "timestamp": "2026-12-04T18:40:00Z",
+            "message": "Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service.\n\nUser data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available.\n\nLast night we detected malicious activity from static API keys stored on Pipedream\u2019s platform and promptly notified Pipedream. There is no current indication that user OAuth tokens were affected. As a precaution, users who connected static API keys through Pipedream-powered connectors should rotate those keys immediately.\n\nWe are investigating the full scope, which requires Pipedream\u2019s cooperation. We will notify affected users directly, and will update this page as more information becomes available."
           }
         ]
       },

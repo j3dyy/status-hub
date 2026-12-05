@@ -7,7 +7,7 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-05T17:56:48Z",
+    "lastUpdated": "2026-12-05T23:57:31Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
@@ -1026,32 +1026,22 @@
   "incidents": {
     "active": [
       {
-        "id": "openai-01M91KSA0G2CSC3N9HSRBXSWJC",
-        "title": "Elevated error rates in the Agents API",
+        "id": "openai-01M944191D1M1Z7RX5S060K8Y5",
+        "title": "Elevated errors in ChatGPT conversations",
         "providerId": "openai",
         "severity": "minor",
         "status": "monitoring",
-        "createdAt": "2026-12-04T22:46:18Z",
+        "createdAt": "2026-12-05T22:08:45Z",
         "updates": [
           {
             "stage": "monitoring",
-            "timestamp": "2026-12-05T00:29:23Z",
-            "message": "We\u2019ve applied a mitigation and error rates in the Agents API have decreased. We\u2019re monitoring to make sure the improvement holds."
+            "timestamp": "2026-12-05T22:25:43Z",
+            "message": "Error rates for ChatGPT conversations have decreased after mitigation. We\u2019re monitoring to make sure the improvement holds."
           },
           {
             "stage": "investigating",
-            "timestamp": "2026-12-04T23:47:18Z",
-            "message": "We\u2019re continuing to investigate elevated error rates in the Agents API. We\u2019ll update as we know more."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T23:16:30Z",
-            "message": "We\u2019re continuing to investigate elevated error rates in the Agents API. We\u2019ll update as we know more."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T22:46:18Z",
-            "message": "We\u2019re investigating elevated error rates affecting requests to the Agents API."
+            "timestamp": "2026-12-05T22:08:45Z",
+            "message": "We\u2019re investigating elevated error rates affecting some ChatGPT conversations."
           }
         ]
       },

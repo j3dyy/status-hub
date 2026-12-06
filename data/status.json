@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-05T23:57:31Z",
+    "lastUpdated": "2026-12-06T07:12:47Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 6,
+      "activeIncidentsCount": 5,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -1025,26 +1025,6 @@
   ],
   "incidents": {
     "active": [
-      {
-        "id": "openai-01M944191D1M1Z7RX5S060K8Y5",
-        "title": "Elevated errors in ChatGPT conversations",
-        "providerId": "openai",
-        "severity": "minor",
-        "status": "monitoring",
-        "createdAt": "2026-12-05T22:08:45Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-12-05T22:25:43Z",
-            "message": "Error rates for ChatGPT conversations have decreased after mitigation. We\u2019re monitoring to make sure the improvement holds."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-05T22:08:45Z",
-            "message": "We\u2019re investigating elevated error rates affecting some ChatGPT conversations."
-          }
-        ]
-      },
       {
         "id": "openai-01M917EE0Y1DMFPWYC5PNV4KP1",
         "title": "Intermittent errors starting and resuming Codex Cloud tasks",

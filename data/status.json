@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-06T16:26:35Z",
+    "lastUpdated": "2026-12-06T22:53:10Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 5,
+      "activeIncidentsCount": 4,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -1062,51 +1062,6 @@
             "stage": "investigating",
             "timestamp": "2026-12-04T18:40:00Z",
             "message": "Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service.\n\nUser data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available.\n\nLast night we detected malicious activity from static API keys stored on Pipedream\u2019s platform and promptly notified Pipedream. There is no current indication that user OAuth tokens were affected. As a precaution, users who connected static API keys through Pipedream-powered connectors should rotate those keys immediately.\n\nWe are investigating the full scope, which requires Pipedream\u2019s cooperation. We will notify affected users directly, and will update this page as more information becomes available."
-          }
-        ]
-      },
-      {
-        "id": "perplexity-01M910J9KVFNZVQ1SESSS2VFZF",
-        "title": "Slack integrations unavailable",
-        "providerId": "perplexity",
-        "severity": "none",
-        "status": "identified",
-        "createdAt": "2026-12-04T17:10:25Z",
-        "updates": [
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-04T23:59:19Z",
-            "message": "As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers\u2019 Slack API keys. We are working directly with the Slack team to investigate and resolve the issue. Until then, we are keeping Slack for Computer disabled. We will continue to provide updates here."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T23:26:09Z",
-            "message": "We are continuing to investigate the issue."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T21:30:51Z",
-            "message": "We are continuing to investigate the issue."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T20:24:52Z",
-            "message": "We are continuing to investigate the issue."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T19:24:59Z",
-            "message": "We are continuing to investigate the issue."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T18:12:28Z",
-            "message": "We are continuing to investigate the issue."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T17:10:25Z",
-            "message": "We\u2019re investigating an issue affecting our Slack integrations. The Slack connector and Computer in Slack are currently unavailable. Computer on the web and in the Perplexity apps is not affected."
           }
         ]
       },

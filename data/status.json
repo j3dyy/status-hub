@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-07T15:03:07Z",
+    "lastUpdated": "2026-12-08T04:17:40Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 5,
+      "activeIncidentsCount": 3,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -27,7 +27,7 @@
       "name": "OpenAI",
       "url": "https://status.openai.com",
       "icon": "cpu",
-      "status": "degraded"
+      "status": "operational"
     },
     {
       "id": "claude",
@@ -212,7 +212,7 @@
           "providerId": "openai",
           "name": "OpenAI API Platform",
           "description": "GPT-4o, o1 Reasoning, Embeddings, Audio & Structured Outputs",
-          "status": "degraded",
+          "status": "operational",
           "uptime90d": 99.95,
           "currentLatencyMs": 154,
           "components": [
@@ -1025,46 +1025,6 @@
   ],
   "incidents": {
     "active": [
-      {
-        "id": "openai-01M9771AXPCZWVY3RR7NRE11N6",
-        "title": "Elevated errors with ChatGPT conversations",
-        "providerId": "openai",
-        "severity": "minor",
-        "status": "monitoring",
-        "createdAt": "2026-12-07T02:58:56Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-12-07T03:01:35Z",
-            "message": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
-          },
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-07T02:58:56Z",
-            "message": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation."
-          }
-        ]
-      },
-      {
-        "id": "openai-01M917EE0Y1DMFPWYC5PNV4KP1",
-        "title": "Intermittent errors starting and resuming Codex Cloud tasks",
-        "providerId": "openai",
-        "severity": "none",
-        "status": "monitoring",
-        "createdAt": "2026-12-04T19:10:39Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-12-04T19:40:22Z",
-            "message": "Codex Cloud is currently operating normally. We\u2019re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We\u2019re also working on changes to reduce the likelihood and impact of a recurrence."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-04T19:10:39Z",
-            "message": "We\u2019re investigating intermittent errors when starting or resuming Codex Cloud tasks."
-          }
-        ]
-      },
       {
         "id": "perplexity-01M915PACNW98P5015NZ4NTQHE",
         "title": "Third-party Computer connectors unavailable",

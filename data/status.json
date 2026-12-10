@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-09T13:31:56Z",
+    "lastUpdated": "2026-12-10T04:31:39Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 3,
+      "activeIncidentsCount": 4,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -83,7 +83,7 @@
       "name": "Bitbucket",
       "url": "https://bitbucket.status.atlassian.com",
       "icon": "bitbucket",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "vercel",
@@ -613,7 +613,7 @@
           "providerId": "bitbucket",
           "name": "Atlassian Bitbucket Cloud",
           "description": "Git repository hosting, Bitbucket Pipelines CI/CD, Pull Requests and REST API",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.94,
           "currentLatencyMs": 98,
           "components": [
@@ -1025,6 +1025,21 @@
   ],
   "incidents": {
     "active": [
+      {
+        "id": "bitbucket-gfys2v5nhjfv",
+        "title": "Team Field not populating for Bitbucket, Confluence, Jira, and JSM",
+        "providerId": "bitbucket",
+        "severity": "none",
+        "status": "monitoring",
+        "createdAt": "2026-12-09T17:43:58.564Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-09T17:43:58.634Z",
+            "message": "The issue impacting Bitbucket, Confluence, Jira, and JSM users ability to select the Teams field has been resolved and we are seeing signs of improvement. We'll continue to monitor closely to confirm stability."
+          }
+        ]
+      },
       {
         "id": "perplexity-01M915PACNW98P5015NZ4NTQHE",
         "title": "Third-party Computer connectors unavailable",

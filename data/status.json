@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-10T04:31:39Z",
+    "lastUpdated": "2026-12-10T20:06:51Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 4,
+      "activeIncidentsCount": 5,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -83,7 +83,7 @@
       "name": "Bitbucket",
       "url": "https://bitbucket.status.atlassian.com",
       "icon": "bitbucket",
-      "status": "degraded"
+      "status": "operational"
     },
     {
       "id": "vercel",
@@ -613,7 +613,7 @@
           "providerId": "bitbucket",
           "name": "Atlassian Bitbucket Cloud",
           "description": "Git repository hosting, Bitbucket Pipelines CI/CD, Pull Requests and REST API",
-          "status": "degraded",
+          "status": "operational",
           "uptime90d": 99.94,
           "currentLatencyMs": 98,
           "components": [
@@ -1026,21 +1026,6 @@
   "incidents": {
     "active": [
       {
-        "id": "bitbucket-gfys2v5nhjfv",
-        "title": "Team Field not populating for Bitbucket, Confluence, Jira, and JSM",
-        "providerId": "bitbucket",
-        "severity": "none",
-        "status": "monitoring",
-        "createdAt": "2026-12-09T17:43:58.564Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-12-09T17:43:58.634Z",
-            "message": "The issue impacting Bitbucket, Confluence, Jira, and JSM users ability to select the Teams field has been resolved and we are seeing signs of improvement. We'll continue to monitor closely to confirm stability."
-          }
-        ]
-      },
-      {
         "id": "perplexity-01M915PACNW98P5015NZ4NTQHE",
         "title": "Third-party Computer connectors unavailable",
         "providerId": "perplexity",
@@ -1057,6 +1042,41 @@
             "stage": "investigating",
             "timestamp": "2026-12-04T18:40:00Z",
             "message": "Following a cybersecurity incident at Pipedream, a third-party provider used for certain connectors in Perplexity Computer, we have disabled Pipedream-powered connectors as a precaution while the incident is investigated. Pipedream has also temporarily disabled its service.\n\nUser data and credentials stored on Perplexity are not compromised. Perplexity on the web and in the Perplexity apps, including core Computer functionality, remains available.\n\nLast night we detected malicious activity from static API keys stored on Pipedream\u2019s platform and promptly notified Pipedream. There is no current indication that user OAuth tokens were affected. As a precaution, users who connected static API keys through Pipedream-powered connectors should rotate those keys immediately.\n\nWe are investigating the full scope, which requires Pipedream\u2019s cooperation. We will notify affected users directly, and will update this page as more information becomes available."
+          }
+        ]
+      },
+      {
+        "id": "cloudflare-elh0a0nqx1s3",
+        "title": "Delayed Domain Registration",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "identified",
+        "createdAt": "2026-12-10T19:39:36.127Z",
+        "updates": [
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-10T19:39:36.127Z",
+            "message": "Cloudflare is aware of, and investigating, an issue which potentially causes delays during domain transactions."
+          }
+        ]
+      },
+      {
+        "id": "cloudflare-fcxza02y1yhq",
+        "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "identified",
+        "createdAt": "2026-12-10T14:57:27.599Z",
+        "updates": [
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-10T16:48:03.356Z",
+            "message": "We are continuing to work on a fix for the issue."
+          },
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-10T14:57:27.599Z",
+            "message": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY), Luanda, Angola (LAD), and Lagos, Nigeria (LOS) between 14:13 and 15:40 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors."
           }
         ]
       },

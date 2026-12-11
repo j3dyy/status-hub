@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-10T20:06:51Z",
+    "lastUpdated": "2026-12-11T10:12:36Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 5,
+      "activeIncidentsCount": 4,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -104,7 +104,7 @@
       "name": "npm",
       "url": "https://status.npmjs.org",
       "icon": "npmjs",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "sentry",
@@ -711,7 +711,7 @@
           "providerId": "npmjs",
           "name": "npm Public Registry & Packaging",
           "description": "npm package registry, tarball downloads, CLI publishing, and search",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.97,
           "currentLatencyMs": 64,
           "components": [
@@ -728,7 +728,7 @@
             {
               "id": "npm-publish",
               "name": "Package Publishing & Webhooks",
-              "status": "operational"
+              "status": "degraded_performance"
             }
           ]
         },
@@ -1046,41 +1046,6 @@
         ]
       },
       {
-        "id": "cloudflare-elh0a0nqx1s3",
-        "title": "Delayed Domain Registration",
-        "providerId": "cloudflare",
-        "severity": "minor",
-        "status": "identified",
-        "createdAt": "2026-12-10T19:39:36.127Z",
-        "updates": [
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-10T19:39:36.127Z",
-            "message": "Cloudflare is aware of, and investigating, an issue which potentially causes delays during domain transactions."
-          }
-        ]
-      },
-      {
-        "id": "cloudflare-fcxza02y1yhq",
-        "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
-        "providerId": "cloudflare",
-        "severity": "minor",
-        "status": "identified",
-        "createdAt": "2026-12-10T14:57:27.599Z",
-        "updates": [
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-10T16:48:03.356Z",
-            "message": "We are continuing to work on a fix for the issue."
-          },
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-10T14:57:27.599Z",
-            "message": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY), Luanda, Angola (LAD), and Lagos, Nigeria (LOS) between 14:13 and 15:40 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors."
-          }
-        ]
-      },
-      {
         "id": "cloudflare-0ocqieaifg7h",
         "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
         "providerId": "cloudflare",
@@ -1097,6 +1062,31 @@
             "stage": "investigating",
             "timestamp": "2026-11-10T01:53:58.905Z",
             "message": "Changes to Cloudflare Workers are temporarily not producing Event Subscription events. We have intentionally disabled this feature due to an on-going issue. We are actively working to restore it, but this, regrettably, may take a while. Changes to Workers themselves are working normally. Already deployed Workers are entirely unaffected."
+          }
+        ]
+      },
+      {
+        "id": "npmjs-mt54q6hdbt5g",
+        "title": "Delays in package publish with provenance",
+        "providerId": "npmjs",
+        "severity": "minor",
+        "status": "identified",
+        "createdAt": "2026-12-11T09:04:59.929Z",
+        "updates": [
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-11T09:21:41.333Z",
+            "message": "We are continuing to work on a fix for this issue."
+          },
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-11T09:21:04.080Z",
+            "message": "The issue has been identified."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-11T09:05:00.028Z",
+            "message": "Publishing with provenance may fail, and publish attestations for some recently published packages may be delayed."
           }
         ]
       },

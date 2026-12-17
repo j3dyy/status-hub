@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-17T08:57:12Z",
+    "lastUpdated": "2026-12-17T15:43:39Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 2,
+      "activeIncidentsCount": 4,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -76,7 +76,7 @@
       "name": "GitLab",
       "url": "https://status.gitlab.com",
       "icon": "gitlab",
-      "status": "operational"
+      "status": "partial_outage"
     },
     {
       "id": "bitbucket",
@@ -111,7 +111,7 @@
       "name": "Sentry",
       "url": "https://status.sentry.io",
       "icon": "sentry",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "aws",
@@ -546,7 +546,7 @@
           "providerId": "gitlab",
           "name": "GitLab SaaS & Web Platform",
           "description": "GitLab.com web application, REST/GraphQL API, Git SSH & HTTPS operations, and GitLab Pages",
-          "status": "operational",
+          "status": "partial_outage",
           "uptime90d": 99.96,
           "currentLatencyMs": 94,
           "components": [
@@ -563,7 +563,7 @@
             {
               "id": "gitlab-git",
               "name": "Git Operations",
-              "status": "operational"
+              "status": "partial_outage"
             },
             {
               "id": "gitlab-pages",
@@ -577,7 +577,7 @@
           "providerId": "gitlab",
           "name": "GitLab CI/CD & Cloud Runners",
           "description": "Hosted Linux, Windows, macOS runners, container registry, and GitLab Duo AI",
-          "status": "operational",
+          "status": "partial_outage",
           "uptime90d": 99.93,
           "currentLatencyMs": 108,
           "components": [
@@ -737,7 +737,7 @@
           "providerId": "sentry",
           "name": "Sentry Error Tracking & Ingestion",
           "description": "Real-time issue ingestion, performance tracing, session replay, and alert routing",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.98,
           "currentLatencyMs": 75,
           "components": [
@@ -863,7 +863,7 @@
           "providerId": "cloudflare",
           "name": "Cloudflare Global Network & Edge",
           "description": "Global Edge Network, Cloudflare DNS, Workers & Pages, WAF, and Zero Trust",
-          "status": "degraded",
+          "status": "degraded_performance",
           "uptime90d": 99.99,
           "currentLatencyMs": 24,
           "components": [
@@ -1026,6 +1026,26 @@
   "incidents": {
     "active": [
       {
+        "id": "cloudflare-yjleq6nkou95",
+        "title": "Network Performance Issues in Asia Pacific",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "monitoring",
+        "createdAt": "2026-12-17T12:29:27.673Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-17T12:52:27.246Z",
+            "message": "A fix has been implemented and we are monitoring the results."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-17T12:29:27.673Z",
+            "message": "Cloudflare is investigating network performance degradation affecting parts of the Asia Pacific region. \nWe are working to identify the cause and mitigate the impact. \nWe will provide further updates as more information becomes available."
+          }
+        ]
+      },
+      {
         "id": "cloudflare-0ocqieaifg7h",
         "title": "Changes to Cloudflare Workers are not producing Event Subscription events",
         "providerId": "cloudflare",
@@ -1062,6 +1082,21 @@
             "stage": "monitoring",
             "timestamp": "2026-09-03T16:44:43.899Z",
             "message": "Please follow <a href=\"https://status.mongodb.com/incidents/7g5qmxgkc2y4\">the original status post</a> for updates on AWS me-central-1 and AWS me-south-1 issues."
+          }
+        ]
+      },
+      {
+        "id": "sentry-d0kxfhw02mm9",
+        "title": "Error event processing is delayed",
+        "providerId": "sentry",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2026-12-17T15:37:57.550Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-17T15:37:57.775Z",
+            "message": "We are currently investigating this issue"
           }
         ]
       }

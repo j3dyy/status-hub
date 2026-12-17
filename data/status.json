@@ -7,7 +7,7 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-17T15:43:39Z",
+    "lastUpdated": "2026-12-17T20:01:26Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
@@ -111,7 +111,7 @@
       "name": "Sentry",
       "url": "https://status.sentry.io",
       "icon": "sentry",
-      "status": "degraded"
+      "status": "operational"
     },
     {
       "id": "aws",
@@ -563,7 +563,7 @@
             {
               "id": "gitlab-git",
               "name": "Git Operations",
-              "status": "partial_outage"
+              "status": "operational"
             },
             {
               "id": "gitlab-pages",
@@ -737,7 +737,7 @@
           "providerId": "sentry",
           "name": "Sentry Error Tracking & Ingestion",
           "description": "Real-time issue ingestion, performance tracing, session replay, and alert routing",
-          "status": "degraded",
+          "status": "operational",
           "uptime90d": 99.98,
           "currentLatencyMs": 75,
           "components": [
@@ -1026,6 +1026,21 @@
   "incidents": {
     "active": [
       {
+        "id": "cloudflare-kd9clyqk8rp5",
+        "title": "Increased HTTP Response Times",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2026-12-17T17:15:05.364Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-17T17:15:05.364Z",
+            "message": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
+          }
+        ]
+      },
+      {
         "id": "cloudflare-yjleq6nkou95",
         "title": "Network Performance Issues in Asia Pacific",
         "providerId": "cloudflare",
@@ -1082,21 +1097,6 @@
             "stage": "monitoring",
             "timestamp": "2026-09-03T16:44:43.899Z",
             "message": "Please follow <a href=\"https://status.mongodb.com/incidents/7g5qmxgkc2y4\">the original status post</a> for updates on AWS me-central-1 and AWS me-south-1 issues."
-          }
-        ]
-      },
-      {
-        "id": "sentry-d0kxfhw02mm9",
-        "title": "Error event processing is delayed",
-        "providerId": "sentry",
-        "severity": "minor",
-        "status": "investigating",
-        "createdAt": "2026-12-17T15:37:57.550Z",
-        "updates": [
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-17T15:37:57.775Z",
-            "message": "We are currently investigating this issue"
           }
         ]
       }

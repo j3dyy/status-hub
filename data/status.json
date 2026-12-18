@@ -7,7 +7,7 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-18T02:42:24Z",
+    "lastUpdated": "2026-12-18T08:52:15Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
@@ -863,7 +863,7 @@
           "providerId": "cloudflare",
           "name": "Cloudflare Global Network & Edge",
           "description": "Global Edge Network, Cloudflare DNS, Workers & Pages, WAF, and Zero Trust",
-          "status": "degraded_performance",
+          "status": "degraded",
           "uptime90d": 99.99,
           "currentLatencyMs": 24,
           "components": [
@@ -1035,6 +1035,11 @@
         "updates": [
           {
             "stage": "monitoring",
+            "timestamp": "2026-12-18T04:06:59Z",
+            "message": "New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times than usual. We will provide further updates as our recovery efforts progress."
+          },
+          {
+            "stage": "monitoring",
             "timestamp": "2026-12-18T02:16:33Z",
             "message": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available."
           },
@@ -1056,6 +1061,21 @@
         ]
       },
       {
+        "id": "cloudflare-qknwl1v68721",
+        "title": "Incorrect geo location for some Cloudflare WARP users",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2026-12-18T07:25:49.797Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-18T07:25:49.797Z",
+            "message": "Cloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services."
+          }
+        ]
+      },
+      {
         "id": "cloudflare-kd9clyqk8rp5",
         "title": "Increased HTTP Response Times",
         "providerId": "cloudflare",
@@ -1072,26 +1092,6 @@
             "stage": "investigating",
             "timestamp": "2026-12-17T17:15:05.364Z",
             "message": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
-          }
-        ]
-      },
-      {
-        "id": "cloudflare-yjleq6nkou95",
-        "title": "Network Performance Issues in Asia Pacific",
-        "providerId": "cloudflare",
-        "severity": "minor",
-        "status": "monitoring",
-        "createdAt": "2026-12-17T12:29:27.673Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-12-17T12:52:27.246Z",
-            "message": "A fix has been implemented and we are monitoring the results."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-17T12:29:27.673Z",
-            "message": "Cloudflare is investigating network performance degradation affecting parts of the Asia Pacific region. \nWe are working to identify the cause and mitigate the impact. \nWe will provide further updates as more information becomes available."
           }
         ]
       },

@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-18T15:34:33Z",
+    "lastUpdated": "2026-12-18T23:36:20Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 5,
+      "activeIncidentsCount": 3,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -34,7 +34,7 @@
       "name": "Anthropic Claude",
       "url": "https://status.claude.com",
       "icon": "sparkles",
-      "status": "major_outage"
+      "status": "operational"
     },
     {
       "id": "gemini",
@@ -243,7 +243,7 @@
           "providerId": "claude",
           "name": "claude.ai",
           "description": "Web & mobile interface, Claude Pro/Team, Projects and interactive Artifacts",
-          "status": "major_outage",
+          "status": "operational",
           "uptime90d": 99.4,
           "currentLatencyMs": 118,
           "components": [
@@ -274,7 +274,7 @@
           "providerId": "claude",
           "name": "Claude Console (platform.claude.com)",
           "description": "Developer platform, prompt engineering workbench, API keys and billing management",
-          "status": "major_outage",
+          "status": "operational",
           "uptime90d": 99.93,
           "currentLatencyMs": 84,
           "components": [
@@ -300,7 +300,7 @@
           "providerId": "claude",
           "name": "Claude API (api.anthropic.com)",
           "description": "Direct inference endpoints for Claude 3.5 Sonnet, Claude 3.5 Haiku, and Claude 3 Opus",
-          "status": "major_outage",
+          "status": "operational",
           "uptime90d": 99.5,
           "currentLatencyMs": 142,
           "components": [
@@ -331,7 +331,7 @@
           "providerId": "claude",
           "name": "Claude Code",
           "description": "Agentic command-line developer assistant and IDE tool integration",
-          "status": "major_outage",
+          "status": "operational",
           "uptime90d": 99.44,
           "currentLatencyMs": 105,
           "components": [
@@ -357,7 +357,7 @@
           "providerId": "claude",
           "name": "Claude Cowork",
           "description": "Real-time collaborative workspaces, multi-user sessions, and team memory",
-          "status": "major_outage",
+          "status": "operational",
           "uptime90d": 99.43,
           "currentLatencyMs": 115,
           "components": [
@@ -378,7 +378,7 @@
           "providerId": "claude",
           "name": "Claude for Government",
           "description": "FedRAMP High / DoD IL5 compliant isolated federal cloud enclave",
-          "status": "major_outage",
+          "status": "operational",
           "uptime90d": 100.0,
           "currentLatencyMs": 95,
           "components": [
@@ -1026,26 +1026,6 @@
   "incidents": {
     "active": [
       {
-        "id": "claude-2bh29nlrjdcv",
-        "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-        "providerId": "claude",
-        "severity": "major",
-        "status": "monitoring",
-        "createdAt": "2026-12-18T15:27:46.148Z",
-        "updates": [
-          {
-            "stage": "monitoring",
-            "timestamp": "2026-12-18T15:32:27.574Z",
-            "message": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery."
-          },
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-18T15:27:46.340Z",
-            "message": "We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible."
-          }
-        ]
-      },
-      {
         "id": "cloudflare-qknwl1v68721",
         "title": "Incorrect geo location for some Cloudflare WARP users",
         "providerId": "cloudflare",
@@ -1057,26 +1037,6 @@
             "stage": "investigating",
             "timestamp": "2026-12-18T07:25:49.797Z",
             "message": "Cloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services."
-          }
-        ]
-      },
-      {
-        "id": "cloudflare-kd9clyqk8rp5",
-        "title": "Increased HTTP Response Times",
-        "providerId": "cloudflare",
-        "severity": "minor",
-        "status": "identified",
-        "createdAt": "2026-12-17T17:15:05.364Z",
-        "updates": [
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-18T02:33:55.964Z",
-            "message": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2\u201310 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-17T17:15:05.364Z",
-            "message": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
           }
         ]
       },

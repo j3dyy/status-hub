@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-17T23:33:34Z",
+    "lastUpdated": "2026-12-18T02:42:24Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 4,
+      "activeIncidentsCount": 5,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -27,7 +27,7 @@
       "name": "OpenAI",
       "url": "https://status.openai.com",
       "icon": "cpu",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "claude",
@@ -212,7 +212,7 @@
           "providerId": "openai",
           "name": "OpenAI API Platform",
           "description": "GPT-4o, o1 Reasoning, Embeddings, Audio & Structured Outputs",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.95,
           "currentLatencyMs": 154,
           "components": [
@@ -1026,13 +1026,48 @@
   "incidents": {
     "active": [
       {
+        "id": "openai-01MA37A2APHTRAC9CNQQN6MNJP",
+        "title": "Issue creating new support requests",
+        "providerId": "openai",
+        "severity": "none",
+        "status": "monitoring",
+        "createdAt": "2026-12-18T00:02:26Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-18T02:16:33Z",
+            "message": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available."
+          },
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-18T01:12:11Z",
+            "message": "We\u2019ve applied a fix, and new support requests are being processed again. We\u2019re monitoring to ensure full recovery and working through the backlog of requests affected by this incident.\n\nResponse times may be longer than usual while we address the backlog."
+          },
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-18T00:31:50Z",
+            "message": "We\u2019ve identified the issue preventing new support cases from being created and are working to restore service. Please continue to email [support@openai.com](mailto:support@openai.com) for assistance. Emails are being queued for processing, and response times may be longer than usual. If you\u2019ve already emailed us, there\u2019s no need to resend your request."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-18T00:02:26Z",
+            "message": "We\u2019re investigating an issue that is preventing new support cases from being created.\n\nIn the meantime, please send support requests to **[support@openai.com](mailto:support@openai.com)**. Emails are being queued for processing, and response times may be longer than usual. If you\u2019ve already emailed us, there\u2019s no need to resend your request."
+          }
+        ]
+      },
+      {
         "id": "cloudflare-kd9clyqk8rp5",
         "title": "Increased HTTP Response Times",
         "providerId": "cloudflare",
         "severity": "minor",
-        "status": "investigating",
+        "status": "identified",
         "createdAt": "2026-12-17T17:15:05.364Z",
         "updates": [
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-18T02:33:55.964Z",
+            "message": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2\u201310 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed."
+          },
           {
             "stage": "investigating",
             "timestamp": "2026-12-17T17:15:05.364Z",

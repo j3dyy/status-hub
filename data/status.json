@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-19T18:53:11Z",
+    "lastUpdated": "2026-12-19T21:53:53Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 5,
+      "activeIncidentsCount": 6,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -1035,8 +1035,33 @@
         "updates": [
           {
             "stage": "investigating",
+            "timestamp": "2026-12-19T19:56:07.584Z",
+            "message": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible."
+          },
+          {
+            "stage": "investigating",
             "timestamp": "2026-12-19T17:55:43.138Z",
             "message": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible."
+          }
+        ]
+      },
+      {
+        "id": "cloudflare-1se6byabmz0c",
+        "title": "Network Performance Issues in S\u00e3o Paulo, Brazil",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "identified",
+        "createdAt": "2026-12-19T19:35:20.034Z",
+        "updates": [
+          {
+            "stage": "identified",
+            "timestamp": "2026-12-19T21:21:01.361Z",
+            "message": "The issue has been identified and a fix is being implemented."
+          },
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-19T19:35:20.034Z",
+            "message": "Cloudflare is investigating an issue affecting network performance in S\u00e3o Paulo, Brazil (GRU). We are working to resolve this issue."
           }
         ]
       },

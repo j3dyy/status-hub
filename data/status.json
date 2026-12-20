@@ -7,7 +7,7 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-20T05:35:19Z",
+    "lastUpdated": "2026-12-20T11:08:25Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
@@ -1055,9 +1055,14 @@
         "title": "Network Performance Issues in S\u00e3o Paulo, Brazil",
         "providerId": "cloudflare",
         "severity": "minor",
-        "status": "identified",
+        "status": "monitoring",
         "createdAt": "2026-12-19T19:35:20.034Z",
         "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-20T07:36:49.924Z",
+            "message": "A fix has been implemented and we are monitoring the results."
+          },
           {
             "stage": "identified",
             "timestamp": "2026-12-19T21:21:01.361Z",

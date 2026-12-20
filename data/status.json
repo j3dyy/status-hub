@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-20T20:05:27Z",
+    "lastUpdated": "2026-12-20T23:28:22Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 5,
+      "activeIncidentsCount": 6,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -90,7 +90,7 @@
       "name": "Vercel",
       "url": "https://www.vercel-status.com",
       "icon": "vercel",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "docker",
@@ -659,14 +659,14 @@
           "providerId": "vercel",
           "name": "Vercel Edge Platform & Deployments",
           "description": "Global Edge Network CDN, Serverless/Edge Functions, Deployments pipeline and Vercel Storage",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.99,
           "currentLatencyMs": 48,
           "components": [
             {
               "id": "vercel-edge",
               "name": "Edge Network (CDN & Anycast)",
-              "status": "operational"
+              "status": "partial_outage"
             },
             {
               "id": "vercel-builds",
@@ -1082,6 +1082,21 @@
             "stage": "investigating",
             "timestamp": "2026-11-10T01:53:58.905Z",
             "message": "Changes to Cloudflare Workers are temporarily not producing Event Subscription events. We have intentionally disabled this feature due to an on-going issue. We are actively working to restore it, but this, regrettably, may take a while. Changes to Workers themselves are working normally. Already deployed Workers are entirely unaffected."
+          }
+        ]
+      },
+      {
+        "id": "vercel-lvsvjh9pl9wm",
+        "title": "Elevated CDN request and function errors",
+        "providerId": "vercel",
+        "severity": "major",
+        "status": "monitoring",
+        "createdAt": "2026-12-20T20:19:12.102Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-20T20:19:12.692Z",
+            "message": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available."
           }
         ]
       },

@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-22T15:48:24Z",
+    "lastUpdated": "2026-12-22T21:06:35Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 4,
+      "activeIncidentsCount": 5,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -1025,6 +1025,21 @@
   ],
   "incidents": {
     "active": [
+      {
+        "id": "cloudflare-ajr2y78eq34b",
+        "title": "Cloudflare Email Sending Setup Issues",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2026-12-22T21:01:56.301Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2026-12-22T21:01:56.301Z",
+            "message": "Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have already completed setup are not affected by this issue. We are working to mitigate this problem. More updates to follow shortly."
+          }
+        ]
+      },
       {
         "id": "cloudflare-qknwl1v68721",
         "title": "Incorrect geo location for some Cloudflare WARP users",

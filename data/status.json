@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-23T07:32:25Z",
+    "lastUpdated": "2026-12-23T15:10:10Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 4,
+      "activeIncidentsCount": 3,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -97,7 +97,7 @@
       "name": "Docker",
       "url": "https://status.docker.com",
       "icon": "docker",
-      "status": "partial_outage"
+      "status": "operational"
     },
     {
       "id": "npmjs",
@@ -685,7 +685,7 @@
           "providerId": "docker",
           "name": "Docker Hub & Container Infrastructure",
           "description": "Docker Hub container registry, authentication token service, and Docker Build Cloud",
-          "status": "partial_outage",
+          "status": "operational",
           "uptime90d": 99.95,
           "currentLatencyMs": 88,
           "components": [
@@ -1062,26 +1062,6 @@
             "stage": "investigating",
             "timestamp": "2026-11-10T01:53:58.905Z",
             "message": "Changes to Cloudflare Workers are temporarily not producing Event Subscription events. We have intentionally disabled this feature due to an on-going issue. We are actively working to restore it, but this, regrettably, may take a while. Changes to Workers themselves are working normally. Already deployed Workers are entirely unaffected."
-          }
-        ]
-      },
-      {
-        "id": "docker-01MA714A0PH2BESQCYTTX25755",
-        "title": "Cloud Sandbox can't be created with 'failed MCP servers couldn't be connected' error",
-        "providerId": "docker",
-        "severity": "major",
-        "status": "identified",
-        "createdAt": "2026-12-19T11:31:24Z",
-        "updates": [
-          {
-            "stage": "identified",
-            "timestamp": "2026-12-19T12:18:42Z",
-            "message": "Impact is currently limited to a small number of accounts and will be fixed during business hours on Monday 21 December."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-19T11:31:24Z",
-            "message": "We're investigating an issue that prevents some users from creating cloud sandboxes. Affected users see the error \"MCP servers couldn't be connected\", even when no MCP server is selected. Signing in again doesn't fix it. We'll post an update as soon as we know more."
           }
         ]
       },

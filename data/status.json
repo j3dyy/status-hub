@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-31T17:14:21Z",
+    "lastUpdated": "2026-12-31T22:42:45Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 2,
+      "activeIncidentsCount": 3,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -34,7 +34,7 @@
       "name": "Anthropic Claude",
       "url": "https://status.claude.com",
       "icon": "sparkles",
-      "status": "operational"
+      "status": "degraded"
     },
     {
       "id": "gemini",
@@ -243,7 +243,7 @@
           "providerId": "claude",
           "name": "claude.ai",
           "description": "Web & mobile interface, Claude Pro/Team, Projects and interactive Artifacts",
-          "status": "operational",
+          "status": "degraded_performance",
           "uptime90d": 99.4,
           "currentLatencyMs": 118,
           "components": [
@@ -274,7 +274,7 @@
           "providerId": "claude",
           "name": "Claude Console (platform.claude.com)",
           "description": "Developer platform, prompt engineering workbench, API keys and billing management",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.93,
           "currentLatencyMs": 84,
           "components": [
@@ -300,7 +300,7 @@
           "providerId": "claude",
           "name": "Claude API (api.anthropic.com)",
           "description": "Direct inference endpoints for Claude 3.5 Sonnet, Claude 3.5 Haiku, and Claude 3 Opus",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.5,
           "currentLatencyMs": 142,
           "components": [
@@ -331,7 +331,7 @@
           "providerId": "claude",
           "name": "Claude Code",
           "description": "Agentic command-line developer assistant and IDE tool integration",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.44,
           "currentLatencyMs": 105,
           "components": [
@@ -357,7 +357,7 @@
           "providerId": "claude",
           "name": "Claude Cowork",
           "description": "Real-time collaborative workspaces, multi-user sessions, and team memory",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 99.43,
           "currentLatencyMs": 115,
           "components": [
@@ -378,7 +378,7 @@
           "providerId": "claude",
           "name": "Claude for Government",
           "description": "FedRAMP High / DoD IL5 compliant isolated federal cloud enclave",
-          "status": "operational",
+          "status": "degraded",
           "uptime90d": 100.0,
           "currentLatencyMs": 95,
           "components": [
@@ -1025,6 +1025,31 @@
   ],
   "incidents": {
     "active": [
+      {
+        "id": "claude-69zc2j27fhhf",
+        "title": "Some purchases in the Claude iOS app failed or were delayed",
+        "providerId": "claude",
+        "severity": "minor",
+        "status": "monitoring",
+        "createdAt": "2026-12-31T17:31:41.659Z",
+        "updates": [
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-31T19:32:16.828Z",
+            "message": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doesn't work."
+          },
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-31T18:21:26.339Z",
+            "message": "Purchase failures in the Claude iOS app have stopped, but a small share of new purchases are still delayed, and some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases."
+          },
+          {
+            "stage": "monitoring",
+            "timestamp": "2026-12-31T17:31:41.771Z",
+            "message": "From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases."
+          }
+        ]
+      },
       {
         "id": "cloudflare-qknwl1v68721",
         "title": "Incorrect geo location for some Cloudflare WARP users",

@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2026-12-30T21:35:37Z",
+    "lastUpdated": "2026-12-31T01:56:01Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 3,
+      "activeIncidentsCount": 2,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -69,7 +69,7 @@
       "name": "GitHub",
       "url": "https://www.githubstatus.com",
       "icon": "github",
-      "status": "degraded"
+      "status": "operational"
     },
     {
       "id": "gitlab",
@@ -484,7 +484,7 @@
           "providerId": "github",
           "name": "GitHub Core Services",
           "description": "Git repository operations, Pull Requests, Webhooks and REST/GraphQL APIs",
-          "status": "degraded",
+          "status": "operational",
           "uptime90d": 99.99,
           "currentLatencyMs": 85,
           "components": [
@@ -515,14 +515,14 @@
           "providerId": "github",
           "name": "GitHub Compute & Automation",
           "description": "GitHub Actions runners, Codespaces, and GitHub Copilot completions",
-          "status": "degraded",
+          "status": "operational",
           "uptime90d": 99.92,
           "currentLatencyMs": 112,
           "components": [
             {
               "id": "gh-actions",
               "name": "GitHub Actions Workflow Runners",
-              "status": "degraded_performance"
+              "status": "operational"
             },
             {
               "id": "gh-copilot",
@@ -1025,36 +1025,6 @@
   ],
   "incidents": {
     "active": [
-      {
-        "id": "github-7tc25rmr251l",
-        "title": "Run start delays for Actions runners",
-        "providerId": "github",
-        "severity": "minor",
-        "status": "investigating",
-        "createdAt": "2026-12-30T20:05:27.813Z",
-        "updates": [
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-30T21:27:37.747Z",
-            "message": "We have identified a cause for the delayed GitHub Actions runner assignments and we are rolling out a mitigation."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-30T20:53:41.118Z",
-            "message": "We are investigating similar impact to standard runners along with self-hosted and larger runners.<br /><br />Delayed runner assignments are caused by a backlog of runner update events awaiting processing. Part of the mitigation of the Actions incident earlier today increased volume of runner update events. The consumers of those events were unable to keep up with the increased event production rate until the source of the increased event production was disabled at 19:36 UTC. Consumers are slowly catching up while we continue to evaluate options to accelerate event processing for faster full mitigation."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-30T20:10:16.582Z",
-            "message": "We are investigating reports of run start delays for self-hosted and larger runners for Actions. We have applied a mitigation and are investigating opportunities to accelerate recovery."
-          },
-          {
-            "stage": "investigating",
-            "timestamp": "2026-12-30T20:05:28.026Z",
-            "message": "We are investigating reports of degraded performance for Actions"
-          }
-        ]
-      },
       {
         "id": "cloudflare-qknwl1v68721",
         "title": "Incorrect geo location for some Cloudflare WARP users",

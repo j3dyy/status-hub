@@ -7,12 +7,12 @@
     "supportUrl": "https://help.example.com",
     "status": "major_outage",
     "statusMessage": "Major Outage Detected Across External Services",
-    "lastUpdated": "2027-01-01T11:29:39Z",
+    "lastUpdated": "2027-01-01T18:59:22Z",
     "refreshIntervalSeconds": 30,
     "currentMetrics": {
       "overallUptime30d": "99.98%",
       "averageLatencyMs": 142,
-      "activeIncidentsCount": 2,
+      "activeIncidentsCount": 3,
       "upcomingMaintenanceCount": 1
     }
   },
@@ -1025,6 +1025,21 @@
   ],
   "incidents": {
     "active": [
+      {
+        "id": "cloudflare-j3evxpmhjttq",
+        "title": "Elevated R2 Latency",
+        "providerId": "cloudflare",
+        "severity": "minor",
+        "status": "investigating",
+        "createdAt": "2027-01-01T17:12:57.440Z",
+        "updates": [
+          {
+            "stage": "investigating",
+            "timestamp": "2027-01-01T17:12:57.440Z",
+            "message": "Cloudflare is investigating elevated latency and degraded performance affecting R2 requests routed from Western Europe to North American buckets. Customers accessing North American R2 buckets from Europe may experience increased request latency or intermittent timeouts. We are working to mitigate this issue and will provide more updates shortly."
+          }
+        ]
+      },
       {
         "id": "cloudflare-qknwl1v68721",
         "title": "Incorrect geo location for some Cloudflare WARP users",
